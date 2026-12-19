@@ -1,0 +1,6 @@
+{
+  "name": "styleku",
+  "private": true,
+  "description": "StyleKu - katalog baju, Bootstrap 5.3 (desktop)",
+  "scripts": {"start": "php -S 127.0.0.1:8000"}
+}

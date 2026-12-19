@@ -1,0 +1,32 @@
+/* ============================================================
+   print.css (Versi B) - Tampilan khusus saat dicetak (window.print)
+   ============================================================ */
+@media print {
+  @page { size: A4; margin: 15mm; }
+
+  body { background: #fff !important; color: #000; font-size: 11pt; }
+
+  /* Sembunyikan elemen yang tidak perlu dicetak */
+  .no-print,
+  header,
+  aside,
+  nav,
+  footer,
+  .btn,
+  .toast,
+  .modal, .dropdown-menu, .toast-container { display: none !important; }
+
+  .print-only { display: block !important; }
+
+  /* Katalog: kolom utama selebar halaman, card jadi 3 kolom rapi */
+  main { max-width: 100% !important; padding: 0 !important; }
+  .grid-produk { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 10px !important; }
+  .produk-card { box-shadow: none !important; border: 1px solid #ccc !important; break-inside: avoid; }
+  .foto-wrap { aspect-ratio: 4 / 3 !important; }
+  .foto-wrap img { opacity: 1 !important; }
+  .badge { border: 1px solid #000; color: #000 !important; background: #fff !important; }
+
+  /* Struk: tampil sederhana hitam-putih */
+  .struk { box-shadow: none !important; border: 1px solid #000 !important; max-width: 100% !important; margin: 0 auto; }
+  .text-success, .text-error, .text-warning, .text-primary { color: #000 !important; }
+}
